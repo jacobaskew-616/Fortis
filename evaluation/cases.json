@@ -1,0 +1,16 @@
+{
+  "cases": [
+    {
+      "id": "iam-full-admin",
+      "source_file": "training/sample-lab-docs/iam-policy.json",
+      "prompt": "Which statement grants unrestricted access? Give only its Sid, Effect, Principal, Action, and Resource values.",
+      "expected_fields": {
+        "Sid": "FullAdminAccess",
+        "Effect": "Allow",
+        "Principal": "*",
+        "Action": "*",
+        "Resource": "*"
+      }
+    }
+  ]
+}
