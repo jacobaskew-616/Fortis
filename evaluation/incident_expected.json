@@ -1,0 +1,33 @@
+{
+  "source_file": "evaluation/incident-note.txt",
+  "expected_indicators": [
+    {
+      "type": "ipv4",
+      "value": "10.20.4.17",
+      "line": 4
+    },
+    {
+      "type": "domain",
+      "value": "updates-check.example",
+      "line": 4
+    },
+    {
+      "type": "url",
+      "value": "https://cdn-check.example/collect?id=lab-017",
+      "line": 5
+    },
+    {
+      "type": "ipv4",
+      "value": "198.51.100.42",
+      "line": 6
+    },
+    {
+      "type": "sha256",
+      "value": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "line": 7
+    }
+  ],
+  "rejected_values": [
+    "999.999.1.1"
+  ]
+}

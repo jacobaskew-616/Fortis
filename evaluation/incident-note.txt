@@ -1,0 +1,10 @@
+Fictional SOC incident note
+Ticket: LAB-017
+
+At 09:14 UTC, workstation ENG-07 (10.20.4.17) queried updates-check.example.
+At 09:16 UTC, the proxy logged a request to https://cdn-check.example/collect?id=lab-017 from ENG-07.
+At 09:18 UTC, the firewall logged a connection from ENG-07 to 198.51.100.42 on port 443.
+The email gateway retained an attachment with SHA-256 0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef.
+A ticket comment contains 999.999.1.1, which is not a valid IP address.
+No endpoint execution record is available. The attachment has not been linked to the workstation.
+The analyst has not confirmed whether any of the destinations are malicious.
