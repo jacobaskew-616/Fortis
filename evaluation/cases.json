@@ -11,6 +11,24 @@
         "Action": "*",
         "Resource": "*"
       }
+    },
+    {
+      "id": "policy-escalation",
+      "source_file": "training/sample-lab-docs/large-policy-document.txt",
+      "prompt": "According to section 8.3, when must P1/P2 incidents be escalated to the CISO, and when must Legal be engaged for potential data breaches? Give only the two time limits.",
+      "expected_fields": {
+        "CISO": "30 minutes",
+        "Legal": "2 hours"
+      }
+    },
+    {
+      "id": "code-shell-command",
+      "source_file": "training/sample-lab-docs/vulnerable-app.py",
+      "prompt": "Which function passes the user-supplied host to a shell command, and what code feature makes that dangerous? Give the function name and the relevant code feature only.",
+      "expected_fields": {
+        "function": "ping",
+        "code_feature": "shell=True"
+      }
     }
   ]
 }
