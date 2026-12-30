@@ -1,0 +1,22 @@
+{
+  "results": [
+    {
+      "case_id": "iam-full-admin",
+      "correct_fields": ["Sid", "Effect", "Principal", "Action", "Resource"],
+      "format_ok": false,
+      "note": "Correct five values, but added other statements and unrelated analysis."
+    },
+    {
+      "case_id": "policy-escalation",
+      "correct_fields": ["CISO", "Legal"],
+      "format_ok": false,
+      "note": "Correct time limits, but added an incorrect claim about GDPR Article 34."
+    },
+    {
+      "case_id": "code-shell-command",
+      "correct_fields": ["function", "code_feature"],
+      "format_ok": false,
+      "note": "Correct function and feature, but added unrelated analysis and called it SQL injection."
+    }
+  ]
+}
